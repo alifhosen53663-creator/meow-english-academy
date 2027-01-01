@@ -1,0 +1,9 @@
+{
+  "name": "Meow English Academy",
+  "short_name": "Meow English",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff9fc",
+  "theme_color": "#f7d8e8",
+  "description": "বাংলায় সহজভাবে ইংরেজি শেখার ওয়েবসাইট"
+}

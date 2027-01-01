@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7d8e8">
+  <title>Meow English Academy</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="cat">🐱</span><span>Meow English Academy<small>Learn English step by step</small></span></a>
+    <nav class="top-links"><a href="ai.html">🐾 Meow AI</a><a href="search.html">🔎 Google Search</a></nav><button id="themeBtn" class="icon-btn" aria-label="থিম বদলাও">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">WELCOME TO YOUR ENGLISH CLASS</p>
+        <h1>ইংরেজি শিখি <em>সহজভাবে!</em></h1>
+        <p>প্রতিদিন অল্প অল্প করে শিখো, অনুশীলন করো, আর নিজের অগ্রগতি দেখো।</p>
+        <a class="primary-btn" href="#lessons">পড়া শুরু করো →</a>
+      </div>
+      <div class="hero-cat" aria-hidden="true">🐈‍⬛<span>📚</span></div>
+    </section>
+
+    <section class="quick-tools"><a class="tool-card ai-card" href="ai.html"><span>🐱</span><strong>Meow AI</strong><small>যেকোনো প্রশ্ন করো</small></a><a class="tool-card search-card" href="search.html"><span>🔎</span><strong>Google Search</strong><small>Google দিয়ে খুঁজে দেখো</small></a></section>
+    <section class="stats">
+      <div class="stat"><strong id="doneCount">0</strong><span>সম্পন্ন Lesson</span></div>
+      <div class="stat"><strong id="quizScore">0</strong><span>সঠিক Quiz উত্তর</span></div>
+      <div class="stat"><strong>১ ঘণ্টা</strong><span>দৈনিক লক্ষ্য</span></div>
+    </section>
+
+    <section id="lessons" class="section">
+      <div class="section-head"><div><p class="eyebrow">YOUR STUDY LIBRARY</p><h2>তোমার Lesson</h2></div><span class="pill">Basic থেকে HSC</span></div>
+      <div class="filter-row">
+        <input id="search" type="search" placeholder="Lesson খুঁজো..." aria-label="Lesson খুঁজো">
+        <select id="filter" aria-label="Lesson বিভাগ">
+          <option value="all">সব Lesson</option><option value="basic">Grammar Basic</option><option value="present">Present Tense</option><option value="past">Past Tense</option><option value="future">Future Tense</option>
+        </select>
+      </div>
+      <div id="lessonGrid" class="lesson-grid"></div>
+    </section>
+
+    <section class="section practice-section">
+      <div class="section-head"><div><p class="eyebrow">PRACTICE TIME</p><h2>আজকের অনুশীলন</h2></div><span class="pill pink">একবারে একটি প্রশ্ন</span></div>
+      <article class="practice-card">
+        <div class="practice-meta"><span id="qNumber">প্রশ্ন ১</span><span>Future Simple</span></div>
+        <h3 id="question">সে কি আগামীকাল ফুটবল খেলবে না?</h3>
+        <p class="hint">ইংরেজিতে লেখো। Formula: Will + Subject + not + V1 + ...?</p>
+        <input id="answer" type="text" placeholder="তোমার উত্তর এখানে লেখো..." autocomplete="off">
+        <div class="practice-actions"><button id="checkBtn" class="primary-btn">উত্তর যাচাই</button><button id="showHintBtn" class="secondary-btn">ইঙ্গিত</button></div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <button id="nextBtn" class="next-btn" hidden>পরের প্রশ্ন →</button>
+      </article>
+    </section>
+
+    <section class="section notes-section">
+      <div class="section-head"><div><p class="eyebrow">QUICK REVISION</p><h2>মনে রাখবে</h2></div></div>
+      <div class="note-grid">
+        <div class="note"><span>01</span><h3>Positive</h3><code>Subject + will + V1</code><p>I will learn English.</p></div>
+        <div class="note"><span>02</span><h3>Negative</h3><code>Subject + will not + V1</code><p>He will not play football.</p></div>
+        <div class="note"><span>03</span><h3>Question</h3><code>Will + Subject + V1?</code><p>Will he go to school?</p></div>
+        <div class="note"><span>04</span><h3>Negative Question</h3><code>Will + Subject + not + V1?</code><p>Will he not eat rice?</p></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lessonModal" class="modal" hidden>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><h2 id="modalTitle">Lesson</h2><button id="modalClose" class="icon-btn" aria-label="বন্ধ করো">✕</button></div>
+      <div id="modalBody"></div>
+      <p class="modal-tip">🐾 ধীরে ধীরে পড়ো। বুঝে গেলে অনুশীলন করো।</p>
+    </article>
+  </div>
+  <footer><div>🐾 Meow English Academy</div><p>ধীরে ধীরে শেখো — নিয়মিত অনুশীলনই আসল।</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
